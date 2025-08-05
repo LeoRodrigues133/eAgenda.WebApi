@@ -1,0 +1,6 @@
+{
+  "title": "eAgenda.WebApi",
+  "description": "Projeto Fullstack em .Net e Angular.",
+  "gif": "https://raw.githubusercontent.com/LeoRodrigues133/eAgenda.WebApp/refs/heads/master/Client/public/apresentacao.gif",
+  "lastCommit": "Implementado módulo de autenticação, base da Infra, base do Domínio e Serviços."
+}
