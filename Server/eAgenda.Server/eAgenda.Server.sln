@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "5.Infra", "5.Infra", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.Domínio", "4.Domínio", "{199BA223-960A-49E1-A68C-A28E9C12653A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.Aplicação", "3.Aplicação", "{80CDD6E5-DC23-4C7A-AE2C-9395C61C4618}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "eAgenda.Dominio", "eAgenda.Dominio\eAgenda.Dominio.csproj", "{3BE287F4-413F-4F7E-9FA6-63B32B37DC89}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3BE287F4-413F-4F7E-9FA6-63B32B37DC89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BE287F4-413F-4F7E-9FA6-63B32B37DC89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BE287F4-413F-4F7E-9FA6-63B32B37DC89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BE287F4-413F-4F7E-9FA6-63B32B37DC89}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3BE287F4-413F-4F7E-9FA6-63B32B37DC89} = {199BA223-960A-49E1-A68C-A28E9C12653A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18E5382F-4159-4A1D-8160-399EE3198FD7}
+	EndGlobalSection
+EndGlobal
