@@ -1,4 +1,5 @@
-﻿using Taikandi;
+﻿using eAgenda.Dominio.ModuloAutenticacao;
+using Taikandi;
 
 namespace eAgenda.Dominio.Compartilhado
 {
